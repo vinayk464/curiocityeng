@@ -1,0 +1,47 @@
+[
+  {
+    "id": "c8da6ee6-5725-46e7-98ca-5c407af9d278",
+    "savedAt": "2026-02-13T12:34:01.247Z",
+    "idea": {
+      "title": "Pocket Research Companion",
+      "interdisciplinaryBlend": "Combine behavioral science, UX design, and LLM prompting.",
+      "mysteryAngle": "Which questions unlock the deepest insights fastest?",
+      "creativeChallenge": "Design an interview ritual that feels playful, not clinical.",
+      "technicalPath": [
+        "Define interview flow",
+        "Design prompt stack",
+        "Build chat UI",
+        "Test with users"
+      ],
+      "ideaType": "combined",
+      "localId": "237110b7-2cb8-4b15-b293-ba5b0ee8a09d"
+    },
+    "profileSnapshot": {
+      "categories": [
+        {
+          "id": "physics",
+          "name": "Physics and Space",
+          "subtopics": [
+            "Black holes",
+            "Cosmology",
+            "Plasma physics",
+            "Quantum mechanics"
+          ],
+          "loves": ""
+        },
+        {
+          "id": "travel",
+          "name": "Travel and Culture",
+          "subtopics": [
+            "Documentary storytelling",
+            "Food journeys"
+          ],
+          "loves": ""
+        }
+      ],
+      "focus": "Physics and Space + Travel and Culture",
+      "createdBy": "curiosity-engine"
+    },
+    "guidance": null
+  }
+]

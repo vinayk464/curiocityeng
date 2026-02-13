@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: curiosity-engine-api
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: AI_ALLOW_MOCK
+        value: "true"
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "60"

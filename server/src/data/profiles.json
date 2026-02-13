@@ -1,0 +1,92 @@
+[
+  {
+    "id": "d0ef6e37-59a6-4e4e-81f5-d8aa18b0caaa",
+    "createdAt": "2026-02-13T12:15:23.585Z",
+    "updatedAt": "2026-02-13T12:15:23.585Z",
+    "categories": [
+      {
+        "subtopics": [
+          "LLMs",
+          "Agents"
+        ],
+        "name": "Artificial Intelligence",
+        "id": "ai",
+        "loves": "building assistants"
+      },
+      {
+        "subtopics": [
+          "Animation",
+          "Generative art"
+        ],
+        "name": "Design and Art",
+        "id": "design",
+        "loves": "motion storytelling"
+      }
+    ],
+    "createdBy": "debug",
+    "focus": "AI + Design"
+  },
+  {
+    "id": "874705d0-c895-4b22-abce-409a2a136f04",
+    "createdAt": "2026-02-13T12:15:14.387Z",
+    "updatedAt": "2026-02-13T12:15:14.387Z",
+    "categories": [
+      {
+        "subtopics": [
+          "LLMs",
+          "Agents"
+        ],
+        "name": "Artificial Intelligence",
+        "id": "ai",
+        "loves": "building assistants"
+      },
+      {
+        "subtopics": [
+          "Animation",
+          "Generative art"
+        ],
+        "name": "Design and Art",
+        "id": "design",
+        "loves": "motion storytelling"
+      }
+    ],
+    "createdBy": "debug",
+    "focus": "AI + Design"
+  },
+  {
+    "id": "85e38b09-c741-4cbb-91dd-7560e5fb7374",
+    "createdAt": "2026-02-13T11:32:03.689Z",
+    "updatedAt": "2026-02-13T14:04:07.896Z",
+    "categories": [
+      {
+        "id": "robotics",
+        "name": "Robotics and Hardware",
+        "subtopics": [
+          "Haptics",
+          "Autonomous navigation",
+          "Sensors",
+          "Microcontrollers",
+          "Drones",
+          "Actuators",
+          "Soft robotics"
+        ],
+        "loves": ""
+      },
+      {
+        "id": "physics",
+        "name": "Physics and Space",
+        "subtopics": [
+          "Black holes",
+          "Quantum mechanics",
+          "Relativity",
+          "Particle physics",
+          "Plasma physics",
+          "Space exploration"
+        ],
+        "loves": ""
+      }
+    ],
+    "focus": "Robotics and Hardware + Physics and Space",
+    "createdBy": "curiosity-engine"
+  }
+]
